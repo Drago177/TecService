@@ -30,7 +30,7 @@ Servicio 2: Reparación de PC \| Duración estimada (en minutos) 120 \| Precio b
 | **`esClienteVIP`** | Booleano (`Boolean`) | `true` | Indica si el cliente cuenta con categoría de beneficio frecuente. |
 | **`turnoConfirmado`** | Booleano (`Boolean`) | `true` | Estado final del procesamiento de la reserva. |
 | **`descuento`** | Número (`Number`) | `0.2` | Cantidad de descuento disponible. |
-| **`precioFinal`** | Número (`Number`) | `19600` | Precio final de la reserva |
+| **`precioFinal`** | Número (`Number`) | `16000` | Precio final de la reserva |
 
 ## **Diagrama de Flujo**
 ![Diagrama de flujo](./Diagrama_de_Flujo.svg)
